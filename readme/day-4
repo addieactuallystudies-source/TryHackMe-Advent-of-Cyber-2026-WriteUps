@@ -1,0 +1,59 @@
+## 4. Linux Fundamentals
+
+During this task, I learned some basic Linux commands used to navigate the terminal, inspect system information, and manage files and services.
+
+### Basic Linux Commands
+
+| Command | Description |
+|---|---|
+| `pwd` | Displays the current working directory. |
+| `ls` | Lists files and directories. |
+| `ls -la` | Lists all files, including hidden files, with detailed information. |
+| `whoami` | Displays the username of the currently logged-in user. |
+| `hostname` | Displays the system's hostname. |
+| `uptime` | Shows how long the system has been running since its last boot, the number of logged-in users, and system load averages. |
+| `uptime -p` | Displays system uptime in a human-readable format. |
+| `cat` | Displays the contents of a file. |
+| `free -h` | Displays RAM and swap memory usage in human-readable format. |
+| `df -h` | Displays disk space usage in human-readable format. |
+| `cd` | Changes the current working directory. |
+| `systemctl status <service>` | Displays the status of a specific system service. |
+
+### Understanding System Services
+
+The `systemctl` command is used to inspect and manage services running in the background.
+
+For example:
+
+```bash
+systemctl status ssh
+```
+
+This displays information about the SSH service, including whether it is active or inactive.
+
+If the output opens in a scrollable view, press `q` to exit and return to the terminal.
+
+Running:
+
+```bash
+systemctl
+```
+
+without additional parameters displays an overview of system services.
+
+### Understanding Pipes (`|`)
+
+The pipe operator (`|`) allows us to combine multiple commands by passing the output of one command as the input to another.
+
+For example:
+
+```bash
+cat filename.txt | less
+```
+
+Here:
+- `cat` reads and outputs the file contents.
+- `|` passes that output to the next command.
+- `less` displays the content in a scrollable format.
+
+We can navigate using the arrow keys and press
