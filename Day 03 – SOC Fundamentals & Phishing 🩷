@@ -1,0 +1,68 @@
+# Day 3 – SOC Fundamentals & Phishing
+
+## 1. What is a Security Operations Center (SOC)?
+
+A **Security Operations Center (SOC)** is a team of IT security professionals responsible for monitoring, preventing, detecting, investigating, and responding to security threats within an organisation's network and systems.
+
+The main goal of a SOC is to identify suspicious activities, investigate potential security incidents, and protect an organisation's digital infrastructure.
+
+## 2. Understanding Phishing
+
+**Phishing** is a type of cyberattack in which attackers use fraudulent electronic communications, usually emails, to trick individuals into performing actions such as:
+
+- Clicking malicious links.
+- Entering passwords or sensitive information.
+- Approving fraudulent payments.
+- Downloading malicious attachments.
+
+Phishing primarily exploits **human behaviour rather than technical vulnerabilities**. Attackers take advantage of trust, curiosity, fear, and urgency to manipulate their victims.
+
+### Modern Phishing Techniques
+
+An important thing I learned is that poor grammar and spelling are no longer reliable indicators of phishing.
+
+With AI tools, attackers can now generate grammatically correct, personalised, and convincing phishing emails.
+
+Therefore, an email looking professional does not automatically make it trustworthy.
+
+## 3. Phishing Email Analysis
+
+During this exercise, I analysed 11 email examples and identified suspicious indicators to distinguish phishing emails from legitimate ones.
+
+### Common phishing indicators identified
+
+1. **Suspicious sender domains:** The sender's display name may look legitimate, but the actual email domain can be completely different.
+2. **Domain impersonation:** Attackers use domains that closely resemble legitimate company domains.
+3. **Urgency and pressure:** Artificial deadlines, countdowns, and threats encourage people to act without verifying.
+4. **Unexpected rewards:** Surprise prizes, discounts, and giveaways can be used as bait.
+5. **Suspicious links:** The displayed link text may not match its actual destination.
+6. **Generic greetings:** Greetings such as "Dear User" can indicate mass phishing campaigns, although they are not conclusive evidence.
+7. **Unexpected requests:** Requests for credentials, payments, or account verification through email links should be treated cautiously.
+8. **False conversations:** Subjects such as "Re:" can create the illusion of an existing conversation.
+
+### Email Analysis – 11 Examples
+
+| Email | Classification | Key observation |
+|---|---|---|
+| 1 | Phishing | Fake cloud billing domain, suspicious discount, and urgency. |
+| 2 | Phishing | Impersonated finance domain and fraudulent invoice approval link. |
+| 3 | Phishing | Generic greeting, fake helpdesk domain, and account suspension threat. |
+| 4 | Phishing | Unexpected prize, suspicious sender domain, and countdown pressure. |
+| 5 | Phishing | Manufactured deadline and unrelated giveaway domain. |
+| 6 | Phishing | Fake Google AI recruitment identity and unrelated sender domain. |
+| 7 | Safe | Legitimate domain, expected delivery confirmation, and matching link destination. |
+| 8 | Safe | Genuine company newsletter with no suspicious requests or urgency. |
+| 9 | Safe | Normal meeting notification from a legitimate colleague. |
+| 10 | Phishing | Lookalike domain, unrealistic holiday offer, and mismatched link destination. |
+| 11 | — | Pending analysis. |
+
+## 4. Key Takeaways
+
+- Never trust an email based only on its display name.
+- Always inspect the actual sender address and domain.
+- Hover over links to verify their real destinations before clicking.
+- Be cautious of unexpected rewards, payment requests, and urgent warnings.
+- AI-generated phishing emails can look extremely convincing.
+- Context matters: a legitimate email should match expected activities and communications.
+
+**My biggest takeaway:** Phishing detection is not just about identifying suspicious-looking emails. It is about analysing the sender, domain, links, context, and intent before deciding whether an email is safe.
