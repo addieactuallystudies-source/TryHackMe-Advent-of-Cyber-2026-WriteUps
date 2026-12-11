@@ -1,0 +1,76 @@
+## 6. How Large Language Models (LLMs) Are Used to Create Phishing Emails
+
+Large Language Models (LLMs) can be used by attackers to generate convincing phishing emails. They can create personalised messages with consistent details, making phishing attempts harder to identify.
+
+### 6.1 Next-Token Prediction
+
+LLMs generate text using a process called **next-token prediction**.
+
+A token is roughly equivalent to a word, although shorter words may share a token and longer words may be divided into multiple tokens.
+
+The process works as follows:
+
+1. The model reads the text generated so far.
+2. It predicts the most probable next token.
+3. The predicted token is added to the message.
+4. The model processes the updated text again.
+5. This process repeats until the message is complete.
+
+This is how an LLM generates complete sentences and emails one token at a time.
+
+### 6.2 Understanding the Transformer Architecture
+
+Large Language Models are built using an architecture called the **Transformer**.
+
+Unlike older systems that process text sequentially, transformers use a mechanism called attention to consider relationships between different parts of the input.
+
+This helps the model maintain context and generate coherent messages.
+
+For example, when generating a phishing email, an LLM can maintain consistency between:
+- An employee's name.
+- Their job role.
+- Their manager's name.
+- Other details mentioned throughout the email.
+
+This makes AI-generated phishing emails appear more personalised and believable.
+
+### 6.3 Understanding AI Hallucinations
+
+LLMs predict probable text rather than directly verifying every fact.
+
+Because of this, they can generate information that sounds convincing but is actually incorrect.
+
+Examples include:
+- Non-existent phone numbers.
+- Company policies that were never written.
+- Statistics that have no reliable source.
+
+This phenomenon is called **AI Hallucination**.
+
+An important takeaway is that fluent and confident responses do not necessarily mean the information is accurate.
+
+### 6.4 Understanding Typosquatting
+
+**Typosquatting** is a technique in which attackers register or use domain names that closely resemble legitimate website domains.
+
+The objective is to exploit small differences that users may overlook.
+
+For example:
+
+```text
+Legitimate: example.com
+Fake:       examp1e.com
+```
+
+A small character difference can make a fraudulent domain look almost identical to a legitimate one.
+
+This technique is commonly used in phishing attacks to trick users into visiting malicious websites or sharing sensitive information.
+
+## Key Takeaways
+
+- LLMs generate text through next-token prediction.
+- Transformers help models understand relationships and context within text.
+- AI can make phishing emails more personalised and convincing.
+- AI hallucinations can produce realistic-sounding but inaccurate information.
+- Typosquatting exploits similarities between legitimate and fraudulent domains.
+- A professional-looking email is not necessarily a trustworthy email.
