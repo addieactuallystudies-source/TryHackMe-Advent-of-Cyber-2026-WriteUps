@@ -1,0 +1,125 @@
+# Day 05 – OSINT Fundamentals
+
+## 1. What is OSINT?
+
+**OSINT (Open Source Intelligence)** is the process of collecting and analysing information from publicly available sources.
+
+The term "open source" does not refer to open-source software. It simply means that the information is openly accessible.
+
+Examples of OSINT:
+- Viewing someone's public social media profile.
+- Researching a company's staff directory.
+- Searching for publicly available information online.
+
+OSINT does not require hacking or password access. This makes it particularly useful for attackers because they can gather information about a target without directly interacting with their systems.
+
+## 2. Understanding robots.txt
+
+Most websites have a file called `robots.txt` located in their root directory.
+
+It provides instructions to search engine crawlers, such as Google, about which pages or directories they should avoid accessing or indexing.
+
+### Important points
+- The file is publicly accessible.
+- It can be viewed by visiting `/robots.txt`.
+- The `Disallow:` directive identifies paths that website crawlers are requested not to access.
+- It does not prevent users from visiting those paths directly.
+
+### Practical Exercise
+
+**Step 1:** Open the following URL in the browser:
+
+```text
+http://10.48.160.150/robots.txt
+```
+
+**Step 2:** Read the contents of the file.
+
+**Step 3:** Locate the line beginning with `Disallow:`.
+
+**Step 4:** Copy the path mentioned after the directive.
+
+**Step 5:** Append that path to the website's base URL and visit it directly.
+
+This demonstrates how information exposed through `robots.txt` can reveal website directories that are not linked from the main pages.
+
+## 3. Understanding Metadata
+
+**Metadata** is information stored within a file that describes details about the file itself.
+
+Different file types can contain different types of metadata.
+
+Examples:
+
+- **Images:** Camera model, date, time, and sometimes GPS coordinates.
+- **Documents:** Software used to create the file and the author's account name.
+
+This information is usually not visible when opening a file normally. However, specialised tools can extract it.
+
+### Tool: ExifTool
+
+`exiftool` is a command-line tool used to read and extract metadata from files.
+
+It is already installed on the TryHackMe AttackBox.
+
+### Practical Exercise – Extracting PDF Metadata
+
+**Step 1:** Download the PDF file from the website.
+
+**Step 2:** Open the AttackBox terminal.
+
+**Step 3:** Navigate to the Downloads directory.
+
+```bash
+cd ~/Downloads
+```
+
+**Step 4:** List the downloaded files.
+
+```bash
+ls
+```
+
+**Step 5:** Extract the PDF metadata.
+
+```bash
+exiftool filename.pdf
+```
+
+Replace `filename.pdf` with the actual downloaded file name.
+
+**Step 6:** Examine the output and identify the author's name.
+
+## 4. Username Investigation
+
+People often reuse the same usernames across different websites and platforms.
+
+This creates an opportunity for OSINT investigators to discover publicly available accounts associated with a particular username.
+
+A username discovered on one platform can become a starting point for investigating other platforms.
+
+### OSINT Tools
+
+**1. Sherlock**
+
+Sherlock is an OSINT tool that searches for a particular username across multiple social networking websites and platforms.
+
+**2. WhatsMyName**
+
+WhatsMyName is another OSINT tool that helps identify publicly available accounts associated with a username across different websites.
+
+These tools automate username searches, reducing the need to manually check individual platforms.
+
+## 5. Key Takeaways
+
+- OSINT involves collecting information from publicly available sources.
+- `robots.txt` can reveal website paths that are not directly linked.
+- The `Disallow:` directive does not provide access protection.
+- Metadata can reveal information about a file's creator and origin.
+- ExifTool helps extract metadata from documents and images.
+- Username reuse can help investigators discover publicly available accounts.
+- Sherlock and WhatsMyName automate username investigations.
+
+### My Learning Outcome
+
+I learned how publicly available information can be collected and analysed to build intelligence about a target. I also explored how website files, document metadata, and username searches can reveal information that may otherwise go unnoticed.
